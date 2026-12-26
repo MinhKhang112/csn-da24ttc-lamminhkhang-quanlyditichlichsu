@@ -5,7 +5,8 @@ XÂY DỰNG CƠ SỞ DỮ LIỆU QUẢN LÝ DI TÍCH LỊCH SỬ
 ![T-SQL](https://img.shields.io/badge/T--SQL-0078D4?style=flat&logo=databricks&logoColor=white)
 ![PowerDesigner](https://img.shields.io/badge/PowerDesigner-Modeling-blue)
 
-1. THÔNG TIN ĐỀ TÀI
+**1. THÔNG TIN ĐỀ TÀI
+**
 
 Tên đề tài: Xây dựng cơ sở dữ liệu quản lý di tích lịch sử và viết các câu truy vấn minh họa.
 
@@ -17,7 +18,8 @@ Lớp: DA24TTC
 
 Giảng viên hướng dẫn: Th.S Võ Thành C 
 
-2. GIỚI THIỆU ĐỒ ÁN
+**2. GIỚI THIỆU ĐỒ ÁN
+**
 
 Mô tả ngắn: Đề tài xây dựng cơ sở dữ liệu quản lý di tích lịch sử nhằm hỗ trợ lưu trữ, cập nhật, tra cứu và thống kê thông tin liên quan đến các di tích.
 Cơ sở dữ liệu quản lý các thông tin về cấp xếp hạng, loại hình di tích, nhân viên phụ trách, cổ vật, các đợt trùng tu, sự kiện lịch sử và khách tham quan.
@@ -43,7 +45,8 @@ Quản lý thông tin khách tham quan.
 
 Thực hiện các câu truy vấn tìm kiếm, lọc và thống kê dữ liệu.
 
-3. THIẾT KẾ CƠ SỞ DỮ LIỆU
+**3. THIẾT KẾ CƠ SỞ DỮ LIỆU
+**
 
 Công cụ sử dụng
 
@@ -97,7 +100,8 @@ DITICH – KHACHTHAMQUAN.
 
 Các mối quan hệ được thiết lập thông qua khóa ngoại nhằm đảm bảo tính toàn vẹn tham chiếu giữa các bảng.
 
-4. CÁC CÂU TRUY VẤN SQL MINH HỌA
+**4. CÁC CÂU TRUY VẤN SQL MINH HỌA
+**
 
 Bộ câu truy vấn được xây dựng nhằm minh họa các thao tác quản lý và khai thác dữ liệu.
 
@@ -141,7 +145,8 @@ Tạo chỉ mục INDEX.
 
 Sử dụng SET STATISTICS IO và SET STATISTICS TIME để theo dõi hoạt động truy vấn.
 
-5. CẤU TRÚC THƯ MỤC DỰ ÁN
+**5. CẤU TRÚC THƯ MỤC DỰ ÁN
+**
 
 QuanLyDiTichLichSu/
 
@@ -207,7 +212,8 @@ QuanLyDiTichLichSu/
 │
 └── README.md
 
-6. HƯỚNG DẪN CÀI ĐẶT
+**6. HƯỚNG DẪN CÀI ĐẶT
+**
 
 Yêu cầu
 
@@ -247,7 +253,8 @@ Thực hiện các câu lệnh SELECT, JOIN, GROUP BY và các truy vấn minh h
 
 Lưu ý: Nếu cơ sở dữ liệu và các bảng đã tồn tại, không chạy lại phần CREATE DATABASE hoặc CREATE TABLE. Cần kiểm tra dữ liệu trước khi chạy lại INSERT để tránh trùng lặp.
 
-7. KẾT QUẢ ĐẠT ĐƯỢC
+**7. KẾT QUẢ ĐẠT ĐƯỢC
+**
 
 Xây dựng mô hình dữ liệu vật lý bằng PowerDesigner.
 
@@ -263,7 +270,8 @@ Minh họa thao tác thêm, sửa, xóa dữ liệu.
 
 Tạo chỉ mục và theo dõi thông tin thực thi truy vấn.
 
-8. TÀI LIỆU ĐÍNH KÈM
+**8. TÀI LIỆU ĐÍNH KÈM
+**
 
 Tên tệp	Nội dung
 
@@ -303,7 +311,8 @@ Thống kê số lượng di tích theo loại hình.png	Kết quả thống kê
 
 Truy vấn tìm kiếm di tích theo tên hoặc địa chỉ.png	Kết quả truy vấn tìm kiếm di tích
 
-9. KẾT LUẬN
+**9. KẾT LUẬN
+**
 
 Đề tài đã xây dựng cơ sở dữ liệu quản lý di tích lịch sử với các bảng dữ liệu có mối quan hệ chặt chẽ. Thông qua việc sử dụng SQL Server và PowerDesigner, đề tài minh họa được quá trình thiết kế cơ sở dữ liệu, xây dựng bảng, khai báo khóa và thực hiện các câu truy vấn phục vụ quản lý, tra cứu và thống kê thông tin di tích lịch sử.
 
