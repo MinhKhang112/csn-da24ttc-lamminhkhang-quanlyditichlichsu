@@ -6,7 +6,7 @@ XÂY DỰNG CƠ SỞ DỮ LIỆU QUẢN LÝ DI TÍCH LỊCH SỬ
 ![PowerDesigner](https://img.shields.io/badge/PowerDesigner-Modeling-blue)
 
 1. THÔNG TIN ĐỀ TÀI
-Tên đề tài: Xây dựng cơ sở dữ liệu quản lý di tích lịch sử và viết các câu truy vấn minh họa.
+Tên đề tài: Xây dựng cơ sở dữ liệu quản lý di tích lịch sử và viết các câu truy vấn minh họa.
 Sinh viên thực hiện: Lâm Minh Khang
 Mã số sinh viên: 110124086
 Lớp: DA24TTC
@@ -59,27 +59,28 @@ Các mối quan hệ được thiết lập thông qua khóa ngoại nhằm đ�
 4. CÁC CÂU TRUY VẤN SQL MINH HỌA
 Bộ câu truy vấn được xây dựng nhằm minh họa các thao tác quản lý và khai thác dữ liệu.
 Các nội dung truy vấn
-1. Truy vấn cơ bản
+a. Truy vấn cơ bản
 SELECT hiển thị dữ liệu từ bảng.
 WHERE lọc dữ liệu theo điều kiện.
 ORDER BY sắp xếp kết quả.
-2. Truy vấn kết hợp
+b. Truy vấn kết hợp
 INNER JOIN kết hợp dữ liệu từ nhiều bảng.
 LEFT JOIN lấy dữ liệu kể cả khi bảng liên quan chưa có bản ghi.
-3. Truy vấn thống kê
+c. Truy vấn thống kê
 COUNT() đếm số lượng.
 SUM() tính tổng kinh phí.
 GROUP BY nhóm dữ liệu.
 HAVING lọc kết quả thống kê.
-4. Thao tác dữ liệu
+d. Thao tác dữ liệu
 INSERT thêm dữ liệu.
 UPDATE cập nhật dữ liệu.
 DELETE xóa dữ liệu.
-5. Tối ưu truy vấn
+e. Tối ưu truy vấn
 Tạo chỉ mục INDEX.
 Sử dụng SET STATISTICS IO và SET STATISTICS TIME để theo dõi hoạt động truy vấn.
 
 5. CẤU TRÚC THƯ MỤC DỰ ÁN
+
 QuanLyDiTichLichSu/
 │
 ├── src/
@@ -114,7 +115,7 @@ QuanLyDiTichLichSu/
 │
 └── README.md
 
-6. HƯỚNG DẪN CÀI ĐẶT
+7. HƯỚNG DẪN CÀI ĐẶT
 Yêu cầu
 Microsoft SQL Server.
 SQL Server Management Studio (SSMS).
@@ -135,7 +136,7 @@ Bước 6: Chạy các câu truy vấn
 Thực hiện các câu lệnh SELECT, JOIN, GROUP BY và các truy vấn minh họa khác để kiểm tra dữ liệu.
 Lưu ý: Nếu cơ sở dữ liệu và các bảng đã tồn tại, không chạy lại phần CREATE DATABASE hoặc CREATE TABLE. Cần kiểm tra dữ liệu trước khi chạy lại INSERT để tránh trùng lặp.
 
-7. KẾT QUẢ ĐẠT ĐƯỢC
+8. KẾT QUẢ ĐẠT ĐƯỢC
 Xây dựng mô hình dữ liệu vật lý bằng PowerDesigner.
 Thiết kế cơ sở dữ liệu gồm 8 bảng.
 Xác định khóa chính, khóa ngoại và các mối quan hệ.
@@ -144,7 +145,7 @@ Lưu ý: Nếu cơ sở dữ liệu và các bảng đã tồn tại, không ch�
 Minh họa thao tác thêm, sửa, xóa dữ liệu.
 Tạo chỉ mục và theo dõi thông tin thực thi truy vấn.
 
-8. TÀI LIỆU ĐÍNH KÈM
+9. TÀI LIỆU ĐÍNH KÈM
 Tên tệp	Nội dung
 QLDTLS.pdm	Mô hình cơ sở dữ liệu vật lý
 quanlydtls.sql	Mã SQL tạo bảng, dữ liệu và truy vấn
@@ -152,6 +153,6 @@ Bao_cao_QLDTLS.docx	Báo cáo đề tài
 Mo_hinh_PDM.png	Hình ảnh mô hình cơ sở dữ liệu
 TruyVan_*.png	Hình ảnh kết quả chạy truy vấn
 
-9. KẾT LUẬN
+10. KẾT LUẬN
 Đề tài đã xây dựng cơ sở dữ liệu quản lý di tích lịch sử với các bảng dữ liệu có mối quan hệ chặt chẽ. Thông qua việc sử dụng SQL Server và PowerDesigner, đề tài minh họa được quá trình thiết kế cơ sở dữ liệu, xây dựng bảng, khai báo khóa và thực hiện các câu truy vấn phục vụ quản lý, tra cứu và thống kê thông tin di tích lịch sử.
 Đây là nền tảng để tiếp tục phát triển hệ thống quản lý di tích lịch sử trong tương lai.
